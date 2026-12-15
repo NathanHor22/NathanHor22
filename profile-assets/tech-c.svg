@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="38" viewBox="0 0 114 38" role="img">
+<title>C</title>
+<defs><linearGradient id="surface" x2="0" y2="100%"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f7f8fa"/></linearGradient></defs>
+<rect x=".5" y="1.5" rx="7" width="113" height="36" fill="#cbd0d6"/>
+<rect x=".5" y=".5" rx="7" width="113" height="36" stroke="#cbd0d6" fill="url(#surface)"/>
+<svg x="9" y="8.5" width="20" height="20" viewBox="0 0 128 128" fill="#222b35"><path fill="#a9bacd" d="M125 50c-4-32-24-50-62-50C29 0 3 24 3 64c0 39 24 64 64 64 32 0 55-19 58-50H87c-2 11-8 20-20 20-21 0-24-16-24-33 0-23 8-35 22-35 13 0 20 7 22 20z" /></svg>
+<text x="36" y="23.25" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222b35">C</text>
+</svg>
